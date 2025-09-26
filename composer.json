@@ -1,0 +1,11 @@
+{
+    "autoload": {
+        "psr-4": {
+            "config\\": "config/",
+            "src\\": "src/"
+        }
+    },
+    "require": {
+        "phpoffice/phpword": "^1.3"
+    }
+}
